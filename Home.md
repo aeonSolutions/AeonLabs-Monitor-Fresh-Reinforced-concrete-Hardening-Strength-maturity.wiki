@@ -2,7 +2,7 @@ Welcome to the AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-mat
 
 -[Buy one ready to deploy at a construction site]()
 - Assemble one by your self
-  - [Parts needed]()
+  - [Parts needed](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Parts-needed)
   - [PCB components]()
 - Firmware code 
   - [Install for the first time]()
