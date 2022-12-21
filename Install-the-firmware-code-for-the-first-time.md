@@ -1,0 +1,1 @@
+Install the firmware code for the first time
