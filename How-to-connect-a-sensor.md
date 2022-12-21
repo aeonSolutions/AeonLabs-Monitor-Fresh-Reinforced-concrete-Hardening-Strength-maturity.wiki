@@ -5,6 +5,8 @@ To connect a sensor to the smart DAQ follow the convention wire colours:
 - Yellow for Data Clock        (SDA pin)
 - White for Data Measurements  (SCL pin)
 
+<br>
+
 ## Types of sensors available 
 Two sensor options for monitoring:
 - Temperature and Humidity sensor probe
