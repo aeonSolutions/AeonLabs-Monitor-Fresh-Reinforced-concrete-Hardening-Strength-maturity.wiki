@@ -5,7 +5,7 @@ Welcome to the AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-mat
   - [Parts needed](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Parts-needed)
   - [PCB components](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/PCB-components)
 - Firmware code 
-  - [Install for the first time]()
+  - [Install for the first time](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Install-the-firmware-code-for-the-first-time)
 
 
 *Two sensor options for monitoring:*
