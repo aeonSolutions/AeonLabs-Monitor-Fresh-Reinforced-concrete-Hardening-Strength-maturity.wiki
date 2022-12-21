@@ -14,19 +14,10 @@ Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Dev
   - [Install for the first time](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Install-the-firmware-code-for-the-first-time)
 
 <br>
-- [How to connect a sensor (pinout)]()
+- [How to connect a sensor](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/How-to-connect-a-sensor)
+
 <br>
 <br>
-
-
-*Two sensor options for monitoring:*
-- Temperature and Humidity sensor proble
-  - [SHT30 metallic proble](https://s.click.aliexpress.com/e/_DDNDKHd) [[Datasheet with sensor specs](https://sensirion.com/media/documents/EA647515/61641D0C/Sensirion_Humidity_Sensors_SHT3x_Datasheet_analog.pdf)]
-  - [SHT30 platic proble](https://s.click.aliexpress.com/e/_Dn2w7Z1)   [[Datasheet with sensor specs](https://sensirion.com/media/documents/EA647515/61641D0C/Sensirion_Humidity_Sensors_SHT3x_Datasheet_analog.pdf)]
-- Temperature sensor proble
-  - [DS18b20](https://s.click.aliexpress.com/e/_DnnJJBd) [[Datasheet with sensor specs](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)]
-
-
 
 
 <br>
