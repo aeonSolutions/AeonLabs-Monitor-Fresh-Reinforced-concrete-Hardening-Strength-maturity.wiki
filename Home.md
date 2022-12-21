@@ -1,4 +1,4 @@
-Welcome to the AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity wiki!
+Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Device wiki!
 
 -[Buy one ready to deploy at a construction site]()
 - Assemble one by your self
@@ -6,6 +6,9 @@ Welcome to the AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-mat
   - [PCB components](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/PCB-components)
 - Firmware code 
   - [Install for the first time](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Install-the-firmware-code-for-the-first-time)
+
+<br>
+<br>
 
 
 *Two sensor options for monitoring:*
