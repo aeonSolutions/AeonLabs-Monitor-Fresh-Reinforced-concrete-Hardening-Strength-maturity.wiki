@@ -20,6 +20,9 @@ Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Dev
 
 - [How to connect a sensor](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/How-to-connect-a-sensor)
 
+- Usage on a construction site
+  - [BLE Terminal App](https://play.google.com/store/apps/details?id=com.mightyit.gops.bleterminal)
+
 <br>
 <br>
 
