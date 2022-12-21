@@ -1,12 +1,20 @@
 Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Device wiki!
 
 -[Buy one ready to deploy at a construction site]()
+
+<br>
+
 - Assemble one by your self
   - [Parts needed](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Parts-needed)
   - [PCB components](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/PCB-components)
+
+<br>
+
 - Firmware code 
   - [Install for the first time](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Install-the-firmware-code-for-the-first-time)
 
+<br>
+- [How to connect a sensor (pinout)]()
 <br>
 <br>
 
@@ -19,14 +27,7 @@ Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Dev
   - [DS18b20](https://s.click.aliexpress.com/e/_DnnJJBd) [[Datasheet with sensor specs](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)]
 
 
-<br>
 
-## Pinout 
-To connect a sensor to the smart DAQ follow the convention wire colors:
-- Red for power (max 5.0V DC)  (PWR pin)
-- Black for Ground             (GND pin)
-- Yellow for Data Clock        (SDA pin)
-- Whilte for Data Measurements (SCL pin)
 
 <br>
 
