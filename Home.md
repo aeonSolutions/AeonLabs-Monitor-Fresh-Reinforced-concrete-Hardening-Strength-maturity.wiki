@@ -1,6 +1,7 @@
 Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Device wiki!
 
--[Buy one ready to deploy at a construction site]()
+- Buy one ready to deploy at a construction site
+-[Buy one on Tindie]()
 
 <br>
 
