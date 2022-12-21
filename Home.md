@@ -1,11 +1,11 @@
 Welcome to the AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity wiki!
 
-
-## Parts needed to assemble one ready to deploy at any construction site
-
--  [Electronic Case Enclosure Waterproof Junction Box](https://s.click.aliexpress.com/e/_DCuKwB1)
--  [3.7V 2000mAh 103450 Lipo Polymer Lithium Rechargeable Battery](https://s.click.aliexpress.com/e/_DDm07rl)
--  [Micro SH 1.0 2Pin connector](https://s.click.aliexpress.com/e/_DmqVKcj)
+-[Buy one ready to deploy at a construction site]()
+- Assemble one by your self
+  - [Parts needed]()
+  - [PCB components]()
+- Firmware code 
+  - [Install for the first time]()
 
 
 *Two sensor options for monitoring:*
