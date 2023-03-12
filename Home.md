@@ -1,11 +1,11 @@
 Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Device wiki!
 
 - Buy one ready to deploy at a construction site
-  - [Buy one on Tindie](https://www.tindie.com/stores/aeonlabs/)
+  - [Buy one on Tindie](https://www.tindie.com/products/aeonlabs/smart-concrete-strength-monitor/)
 
 <br>
 
-- Assemble one by your self
+- Assemble one by yourself
   - [Parts needed](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Parts-needed)
   - [PCB components](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/PCB-components)
 
