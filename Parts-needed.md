@@ -8,6 +8,9 @@
 -  [Temperature sensor problem with cable](https://www.aliexpress.com/item/32827810300.html?channel=twinner )
 -  [Smart Concrete Strength Monitor PCB assembled and ready to use](https://www.tindie.com/products/aeonlabs/smart-concrete-strength-monitor/)
 
+<br>
+<br>
+
 | ![](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Harding-Strength--maturity-/blob/main/designs/battery.png) | ![](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Harding-Strength--maturity-/blob/main/designs/enclosure.png) |
 |-------------|------|
 | ![](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Harding-Strength--maturity-/blob/main/designs/plastic_probe.png) | ![](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Harding-Strength--maturity-/blob/main/designs/temp_probe.png) |
