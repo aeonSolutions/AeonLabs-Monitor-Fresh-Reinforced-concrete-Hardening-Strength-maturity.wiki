@@ -23,7 +23,7 @@ Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Dev
 <br>
 
 - How Maturity and Concrete Strength are determined
-  - [Custom Maturity Model]()
+  - [Customizable Modeling for Calculation of Maturity and Strength Estimation](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Customizable-Modelling-for-Maturity-and-strength-Estimation)
   - [Available literature](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/tree/main/literature)
 
 <br>
