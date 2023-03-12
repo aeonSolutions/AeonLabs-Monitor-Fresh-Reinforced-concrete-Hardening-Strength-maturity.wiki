@@ -6,7 +6,7 @@
 -  [Micro SH 1.0 2Pin connector](https://s.click.aliexpress.com/e/_DmqVKcj)
 -  [JST 2.54mm 3-pin connector ](https://s.click.aliexpress.com/e/_DnFUg5P)
 -  [Temperature sensor problem with cable](https://www.aliexpress.com/item/32827810300.html?channel=twinner )
--  [Smart Concrete Strength Monitor PCB](HTTP://www.tindie.com/aeonlabs)
+-  [Smart Concrete Strength Monitor PCB assembled and ready to use](HTTP://www.tindie.com/aeonlabs)
 
 | ![](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Harding-Strength--maturity-/blob/main/designs/battery.png) | ![](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Harding-Strength--maturity-/blob/main/designs/enclosure.png) |
 |-------------|------|
