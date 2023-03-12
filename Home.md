@@ -38,5 +38,17 @@ Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Dev
 <img src="https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/blob/main/designs/smart%20concrete%20maturity%20inside%20transparent%20enclosure.jpeg" height="350">
 </p>
 
+<p align="center">
+<img src="https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/blob/main/designs/showcase_enclosure_1.jpg" height="350">
+
+<img src="https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/blob/main/designs/showcase_enclosure_2.jpg" height="350">
+
+<img src="https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/blob/main/designs/showcase_enclosure_3.jpg" height="350">
+
+<img src="https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/blob/main/designs/showcase_enclosure_4.jpg" height="350">
+</p>
+
+
+
 
 
