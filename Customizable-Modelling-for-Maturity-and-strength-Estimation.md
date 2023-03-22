@@ -9,16 +9,27 @@ In addition to the standard math operators and precedence, TinyExpr also support
 TinyExpr parses the following grammar:
 
 `<list>      =    <expr> {"," <expr>}`
+
 `<expr>      =    <term> {("+" | "-") <term>}`
+
 `<term>      =    <factor> {("*" | "/" | "%") <factor>}`
+
 `<factor>    =    <power> {"^" <power>}`
+
 `<power>     =    {("-" | "+")} <base>`
+
 `<base>      =    <constant>`
+
                `| <variable>`
+
                `| <function-0> {"(" ")"}`
+
                `| <function-1> <power>`
+
                `| <function-X> "(" <expr> {"," <expr>} ")"`
+
                `| "(" <list> ")"`
+
 
 In addition, whitespace between tokens is ignored.
 
