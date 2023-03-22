@@ -8,7 +8,7 @@ In addition to the standard math operators and precedence, TinyExpr also support
 ### Grammar
 TinyExpr parses the following grammar:
 
-```
+```c
 <list>      =    <expr> {"," <expr>}
 
 <expr>      =    <term> {("+" | "-") <term>}
