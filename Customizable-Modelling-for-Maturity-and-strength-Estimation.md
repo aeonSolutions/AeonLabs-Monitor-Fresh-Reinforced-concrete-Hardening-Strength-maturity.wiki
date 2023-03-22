@@ -10,25 +10,15 @@ TinyExpr parses the following grammar:
 
 ```c
 <list>      =    <expr> {"," <expr>}
-
 <expr>      =    <term> {("+" | "-") <term>}
-
 <term>      =    <factor> {("*" | "/" | "%") <factor>}
-
 <factor>    =    <power> {"^" <power>}
-
 <power>     =    {("-" | "+")} <base>
-
 <base>      =    <constant>
-
                | <variable>
-
                | <function-0> {"(" ")"}
-
                | <function-1> <power>
-
                | <function-X> "(" <expr> {"," <expr>} ")"
-
                | "(" <list> ")"
 
 ```
