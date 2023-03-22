@@ -8,28 +8,30 @@ In addition to the standard math operators and precedence, TinyExpr also support
 ### Grammar
 TinyExpr parses the following grammar:
 
-`<list>      =    <expr> {"," <expr>}`
+```
+<list>      =    <expr> {"," <expr>}
 
-`<expr>      =    <term> {("+" | "-") <term>}`
+<expr>      =    <term> {("+" | "-") <term>}
 
-`<term>      =    <factor> {("*" | "/" | "%") <factor>}`
+<term>      =    <factor> {("*" | "/" | "%") <factor>}
 
-`<factor>    =    <power> {"^" <power>}`
+<factor>    =    <power> {"^" <power>}
 
-`<power>     =    {("-" | "+")} <base>`
+<power>     =    {("-" | "+")} <base>
 
-`<base>      =    <constant>`
+<base>      =    <constant>
 
-               `| <variable>`
+               | <variable>
 
-               `| <function-0> {"(" ")"}`
+               | <function-0> {"(" ")"}
 
-               `| <function-1> <power>`
+               | <function-1> <power>
 
-               `| <function-X> "(" <expr> {"," <expr>} ")"`
+               | <function-X> "(" <expr> {"," <expr>} ")"
 
-               `| "(" <list> ")"`
+               | "(" <list> ")"
 
+```
 
 In addition, whitespace between tokens is ignored.
 
