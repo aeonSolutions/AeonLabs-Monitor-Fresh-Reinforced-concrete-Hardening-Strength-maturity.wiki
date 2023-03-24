@@ -30,8 +30,8 @@ Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Dev
 
 - Usage on a construction site
   - [Android BLE Terminal App](https://play.google.com/store/apps/details?id=com.mightyit.gops.bleterminal)
-  - [Apple iPhone BLE Terminal App]()
-  - [Apple iPad BLE Terminal App]()
+  - [Apple iPhone BLE Terminal App](https://apps.apple.com/us/app/bluetooth-terminal/id1058693037)
+  - [Apple iPad BLE Terminal App](https://apps.apple.com/us/app/ble-terminal-bluetooth-tools/id1511543453)
   - [Configure the Smart device using the BLE Terminal App](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Configure-the-Smart-device-using-the-BLE-Terminal-App)
 
 <br>
