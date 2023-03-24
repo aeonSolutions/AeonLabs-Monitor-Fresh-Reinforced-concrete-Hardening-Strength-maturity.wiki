@@ -1,4 +1,4 @@
-The following $GBRL style commands are available to set up, configure and view sensor data using any BLE terminal App available on Google Play or the Apple Store.
+The following $GBRL style commands are available to set up, configure and view sensor data using any BLE terminal App on Google Play or the Apple Store.
 
 <br>
 
