@@ -1,6 +1,19 @@
 The following $GBRL style commands are available to set up, configure and view sensor data using any BLE terminal App available on Google Play or the Apple Store.
 
-### Concrete Curing GBRL Commands:
+<br>
+
+### Device GBRL commands
+                    - $help $?                           - View available GBRL commands
+                    - $history                           - Measurements History
+                    - $devicetime                        - Device Time
+                    - $debug [on/off] [ble/ uart / all]  - Output Debug
+                    - $debug status                      - view Debug cfg
+                    - debug repository [on/off]          - Save Debug data in the data repository
+                    - $debug verbose  [on/off]           - Output all debug messages
+                    - $debug errors  [on/off]            - Output only Error messages
+
+
+### Concrete Curing GBRL Commands
                    - $temp               - view current temperature value
                    - $st                 - view current strength value
                    - $ma                 - view current maturity value
