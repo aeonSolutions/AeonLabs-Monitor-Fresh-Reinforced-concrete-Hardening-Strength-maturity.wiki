@@ -22,8 +22,10 @@ The following $GBRL style commands are available to set up, configure and view s
                    - $me end             - end measurements
                    - $history            - view a list of measurements history
                    - $numsamples         - view the number of measurements records
-                   - $set ma model       - define a new custom maturity model
-                   - $set st model       - define a new custom strength model
+                   - $ma model           - view current maturity model
+                   - $set ma model       - define a new maturity model
+                   - $st model           - view current strength model
+                   - $set st model       - define a new strength model
                    - $mi                 - view current measurement interval      
                    - $cfg mi [sec]       - config measurements interval in seconds
 
