@@ -26,3 +26,6 @@ The following $GBRL style commands are available to set up, configure and view s
                    - $set st model       - define a new custom strength model
                    - $mi                 - view current measurement interval      
                    - $cfg mi [sec]       - config measurements interval in seconds
+
+<br>
+<br>
