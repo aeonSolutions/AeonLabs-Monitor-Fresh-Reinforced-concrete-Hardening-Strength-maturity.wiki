@@ -5,6 +5,9 @@ The following $GBRL style commands are available to set up, configure and view s
 ### Device GBRL commands
                     - $help $?                           - View available GBRL commands
                     - $history                           - Measurements History
+                    - $wifi status                       - View WIFI status
+                    - $wifi ssid [network name]          - Add WIFI Network
+                    - $wifi clear                        - Clear WIFI credentials
                     - $devicetime                        - Device Time
                     - $debug [on/off] [ble/ uart / all]  - Output Debug
                     - $debug status                      - view Debug cfg
