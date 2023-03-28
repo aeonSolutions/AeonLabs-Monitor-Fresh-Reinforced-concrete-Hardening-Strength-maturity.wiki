@@ -2,7 +2,7 @@ The following $GBRL style commands are available to set up, configure and view s
 
 <br>
 
-### Device GBRL commands
+### Device GBRL Commands
                     - $help $?                           - View available GBRL commands
                     - $history                           - Measurements History
                     - $wifi status                       - View WIFI status
@@ -36,7 +36,7 @@ The following $GBRL style commands are available to set up, configure and view s
 
 <br>
 
-### Dataverse Commands:
+### Dataverse Commands
                     -$dv server               - View Dataverse Server Address
                     -$dv set server           - Set a new Dataverse Server Address
                     -$dv port                 - View Dataverse Server Port
