@@ -6,6 +6,10 @@ Or Any Terminal software for Windows, Linux, or MacOS.
 ### Android Devices
 For Android Devices The "BLE Terminal" is a free Serial Terminal android app,  ready to [download and install](https://play.google.com/store/apps/details?id=com.mightyit.gops.bleterminal) on Google Play
 
+<p align="center">
+<img src="https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/blob/main/designs/ble_terminal_screenshot_1.jpg" height="400"> &nbsp <img src="https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/blob/main/designs/ble_terminal_screenshot_2.jpg" height="400">
+</p>
+
 <br>
 
 ### Ipad & Iphone Devices
