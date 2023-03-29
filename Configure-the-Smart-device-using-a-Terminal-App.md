@@ -3,6 +3,19 @@ Or Any Terminal software for Windows, Linux, or MacOS.
 
 <br>
 
+### Android Devices
+For Android Devices The "BLE Terminal" is a free Serial Terminal android app,  ready to [download and install](https://play.google.com/store/apps/details?id=com.mightyit.gops.bleterminal) on Google Play
+
+<br>
+
+### Ipad & Iphone Devices
+For iPhone and iPad Devices The "BLE Terminal" is a free Serial Terminal IOS app,  ready to [download and install](https://apps.apple.com/us/app/ble-terminal-bluetooth-tools/id1511543453) on the App Store. 
+
+### Windows 
+For Windows X86/X64 Devices "Cool Term" is a free Serial Terminal software,  ready to [download and install](https://freeware.the-meiers.org).
+
+<br>
+
 ### Device GBRL Commands
                     - $help $?                           - View available GBRL commands
                     - $history                           - Measurements History
