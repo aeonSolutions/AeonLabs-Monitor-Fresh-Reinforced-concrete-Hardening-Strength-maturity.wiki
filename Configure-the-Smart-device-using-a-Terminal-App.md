@@ -11,6 +11,8 @@ For Android Devices The "BLE Terminal" is a free Serial Terminal android app,  r
 ### Ipad & Iphone Devices
 For iPhone and iPad Devices The "BLE Terminal" is a free Serial Terminal IOS app,  ready to [download and install](https://apps.apple.com/us/app/ble-terminal-bluetooth-tools/id1511543453) on the App Store. 
 
+<br>
+
 ### Windows 
 For Windows X86/X64 Devices "Cool Term" is a free Serial Terminal software,  ready to [download and install](https://freeware.the-meiers.org).
 
