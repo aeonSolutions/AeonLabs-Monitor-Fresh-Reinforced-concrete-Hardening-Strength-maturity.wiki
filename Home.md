@@ -29,7 +29,7 @@ Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Dev
 <br>
 
 - Usage on a construction site
-  - Ready To install and use software and Apps
+  - Ready to install and use free software and Apps
     - [Windows Serial Terminal software](https://freeware.the-meiers.org)
     - [Android BLE Terminal App](https://play.google.com/store/apps/details?id=com.mightyit.gops.bleterminal)
     - [Apple iPhone BLE Terminal App](https://apps.apple.com/us/app/bluetooth-terminal/id1058693037)
