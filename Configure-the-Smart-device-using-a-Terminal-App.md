@@ -15,6 +15,10 @@ For Android Devices The "BLE Terminal" is a free Serial Terminal android app,  r
 ### Ipad & Iphone Devices
 For iPhone and iPad Devices The "BLE Terminal" is a free Serial Terminal IOS app,  ready to [download and install](https://apps.apple.com/us/app/ble-terminal-bluetooth-tools/id1511543453) on the App Store. 
 
+<p align="center">
+<img src="https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/blob/main/designs/ble_terminal_windows_screenshot_1.png" width=400>
+</p>
+
 <br>
 
 ### Windows 
