@@ -76,7 +76,7 @@ For Windows X86/X64 Devices "Cool Term" is a free Serial Terminal software,  rea
                     - $dv doi                                        - View Dataset Persistant ID
                     - $dv set doi [access password] [persistant ID]   - Set a new Dataset Persistant ID
                     - $dv id                                         - View Dataset ID
-                    - $dv set ui [access password] [time in min]      - Set a new upload Interval
+                    - $dv set ui [access password] [time in min]      - Set a new upload Interval in min
                     - $dv ui                                         - View Dataset Upload Interval
                     - $dv set id [access password] [id]               - Set a new Dataset ID
                     - $dv token [access password]                     - View Dataverse API TOKEN
