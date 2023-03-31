@@ -41,7 +41,7 @@ For Windows X86/X64 Devices "Cool Term" is a free Serial Terminal software,  rea
 
 <br>
 
-### Onboard sensors commands:
+### Onboard Sensors Commands
                     - $ot                           - View Onboard Temperature data (°C/°F)
                     - $oh                           - View Onboard Humidity data ( % )
                     - $oa                           - View onboard acceleration data ( g )
