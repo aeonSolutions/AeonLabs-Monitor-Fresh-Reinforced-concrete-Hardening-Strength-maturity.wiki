@@ -69,15 +69,15 @@ For Windows X86/X64 Devices "Cool Term" is a free Serial Terminal software,  rea
 <br>
 
 ### Dataverse Commands
-                    - $dv server                                     - View Dataverse Server Address
+                    - $dv server                                      - View Dataverse Server Address
                     - $dv set server [access password] [server url]   - Set a new Dataverse Server Address
-                    - $dv port                                       - View Dataverse Server Port
+                    - $dv port                                        - View Dataverse Server Port
                     - $dv set port [access password] [port]           - Set a new Dataverse Server Port
-                    - $dv doi                                        - View Dataset Persistant ID
+                    - $dv doi                                         - View Dataset Persistant ID
                     - $dv set doi [access password] [persistant ID]   - Set a new Dataset Persistant ID
-                    - $dv id                                         - View Dataset ID
+                    - $dv id                                          - View Dataset ID
                     - $dv set ui [access password] [time in min]      - Set a new upload Interval in min
-                    - $dv ui                                         - View Dataset Upload Interval
+                    - $dv UI                                          - View Dataset Upload Interval
                     - $dv set id [access password] [id]               - Set a new Dataset ID
                     - $dv token [access password]                     - View Dataverse API TOKEN
                     - $dv set token [access password]                 - Set a new Dataverse API TOKEN
