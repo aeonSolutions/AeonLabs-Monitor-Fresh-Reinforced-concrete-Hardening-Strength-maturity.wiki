@@ -28,6 +28,7 @@ For Windows X86/X64 Devices "Cool Term" is a free Serial Terminal software,  rea
 
 ### Device GBRL Commands
                     - $help $?                           - View available GBRL commands
+                    - $set pwd [password]                - Set device access password
                     - $history                           - Measurements History
                     - $wifi status                       - View WIFI status
                     - $wifi ssid [network name]          - Add WIFI Network
