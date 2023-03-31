@@ -24,7 +24,7 @@ Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Dev
 <br>
 
 - Power Management
-  - [Estimate battery life](https://climbers.net/sbc/iot-battery-runtime-calculator/?cell=lipo&cellmah=2000&reg=custom&regvmin=3.3&m1=140&m1unit=0&m1sec=1000&m2=85&m2unit=0)
+  - [Estimate battery life](https://climbers.net/sbc/iot-battery-runtime-calculator/?cell=lipo&cellmah=2000&reg=custom&regvmin=3.3&m1=140&m1unit=0&m1sec=300&m2=0.03&m2unit=0)
 
 <br>
 
