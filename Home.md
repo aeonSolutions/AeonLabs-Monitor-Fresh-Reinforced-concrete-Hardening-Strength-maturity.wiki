@@ -18,8 +18,9 @@ Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Dev
 
 <br>
 
-- [How to connect a sensor](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/How-to-connect-a-sensor)
-
+- Connect a Sensor Probe
+  - [How to connect a sensor](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/How-to-connect-a-sensor)
+  - [Calibration of temperature sensor DS18B20]()
 <br>
 
 - How Maturity and Concrete Strength are determined
