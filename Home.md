@@ -23,6 +23,11 @@ Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Dev
   - [Calibration of temperature sensor DS18B20]()
 <br>
 
+- Power Management
+  - [Estimate battery life](https://climbers.net/sbc/iot-battery-runtime-calculator/?cell=lipo&cellmah=2000&reg=custom&regvmin=3.3&m1=140&m1unit=0&m1sec=1000&m2=85&m2unit=0)
+
+<br>
+
 - How Maturity and Concrete Strength are determined
   - [Customizable Modeling for Calculation of Maturity and Strength Estimation](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Customizable-Modelling-for-Maturity-and-strength-Estimation)
   - [Available literature](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/tree/main/literature)
