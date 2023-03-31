@@ -69,18 +69,19 @@ For Windows X86/X64 Devices "Cool Term" is a free Serial Terminal software,  rea
 <br>
 
 ### Dataverse Commands
-                    -$dv server               - View Dataverse Server Address
-                    -$dv set server           - Set a new Dataverse Server Address
-                    -$dv port                 - View Dataverse Server Port
-                    -$dv set port             - Set a new Dataverse Server Port
-                    -$dv doi                  - View Dataset Persistant ID
-                    -$dv set doi              - Set a new Dataset Persistant ID
-                    -$dv id                   - View Dataset ID
-                    -$dv set ui               - Set a new upload Interval
-                    -$dv ui                   - View Dataset Upload Interval
-                    -$dv set id               - Set a new Dataset ID
-                    -$dv token                - View Dataverse API TOKEN
-                    -$dv set token            - Set a new Dataverse API TOKEN
+                    - $dv server                                     - View Dataverse Server Address
+                    - $dv set server [accesspassword] [server url]   - Set a new Dataverse Server Address
+                    - $dv port                                       - View Dataverse Server Port
+                    - $dv set port [accesspassword] [port]           - Set a new Dataverse Server Port
+                    - $dv doi                                        - View Dataset Persistant ID
+                    - $dv set doi [accesspassword] [persistant ID]   - Set a new Dataset Persistant ID
+                    - $dv id                                         - View Dataset ID
+                    - $dv set ui [accesspassword] [time in min]      - Set a new upload Interval
+                    - $dv ui                                         - View Dataset Upload Interval
+                    - $dv set id [accesspassword] [id]               - Set a new Dataset ID
+                    - $dv token [accesspassword]                     - View Dataverse API TOKEN
+                    - $dv set token [accesspassword]                 - Set a new Dataverse API TOKEN
+
 
 <br>
 <br>
