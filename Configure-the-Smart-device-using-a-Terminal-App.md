@@ -41,8 +41,17 @@ For Windows X86/X64 Devices "Cool Term" is a free Serial Terminal software,  rea
 
 <br>
 
+### Onboard sensors commands:
+                    - $ot                           - View Onboard Temperature data (°C/°F)
+                    - $oh                           - View Onboard Humidity data ( % )
+                    - $oa                           - View onboard acceleration data ( g )
+                    - $og                           - View Onboard Gyroscope data ( dps ) 
+                    - $om                           - View Microcontroller Temperature (°C/°F)
+
+<br>
+
 ### Concrete Curing GBRL Commands
-                   - $temp               - View current temperature value
+                   - $probe              - View current probe temperature value (°C/°F)
                    - $st                 - View current strength value
                    - $ma                 - View current maturity value
                    - $me new             - Initialize a new measurements dataset
@@ -56,7 +65,6 @@ For Windows X86/X64 Devices "Cool Term" is a free Serial Terminal software,  rea
                    - $set st model       - Define a new strength model
                    - $mi                 - View current measurement interval      
                    - $cfg mi [sec]       - Config measurements interval in seconds
-
 
 <br>
 
