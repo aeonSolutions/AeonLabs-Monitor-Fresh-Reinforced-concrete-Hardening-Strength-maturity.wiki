@@ -53,12 +53,13 @@ For Windows X86/X64 Devices "Cool Term" is a free Serial Terminal software,  rea
 <br>
 
 ### Concrete Curing GBRL Commands
-                   - $probe              - View current probe temperature value (°C/°F)
+                   - $pt                 - View current probe temperature value (°C/°F)
                    - $st                 - View current strength value
                    - $ma                 - View current maturity value
                    - $me new             - Initialize a new measurements dataset
                    - $me start           - Start measurements
                    - $me end             - End measurements
+                   - $me status          - current measurements status
                    - $history            - View a list of measurements history
                    - $ns                 - view the number of measurements records
                    - $ma model           - View current maturity model
