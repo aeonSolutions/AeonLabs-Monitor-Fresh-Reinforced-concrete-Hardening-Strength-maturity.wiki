@@ -34,6 +34,7 @@ For Windows X86/X64 Devices "Cool Term" is a free Serial Terminal software,  rea
                     - $set pwd [password]                - Set device access password
                     - $history                           - Measurements History
                     - $wifi status                       - View WIFI status
+                    - $wifi networks                     - View configured WIFI networks
                     - $wifi ssid [network name]          - Add WIFI Network
                     - $wifi clear                        - Clear WIFI credentials
                     - $dt                                - Device Time
@@ -78,8 +79,8 @@ For Windows X86/X64 Devices "Cool Term" is a free Serial Terminal software,  rea
                     - $dv set server [access password] [server url]   - Set a new Dataverse Server Address
                     - $dv port                                        - View Dataverse Server Port
                     - $dv set port [access password] [port]           - Set a new Dataverse Server Port
-                    - $dv doi                                         - View Dataset Persistant ID
-                    - $dv set doi [access password] [persistant ID]   - Set a new Dataset Persistant ID
+                    - $dv doi                                         - View Dataset Persistent ID
+                    - $dv set doi [access password] [persistant ID]   - Set a new Dataset Persistent ID
                     - $dv id                                          - View Dataset ID
                     - $dv set ui [access password] [time in min]      - Set a new upload Interval in min
                     - $dv UI                                          - View Dataset Upload Interval
