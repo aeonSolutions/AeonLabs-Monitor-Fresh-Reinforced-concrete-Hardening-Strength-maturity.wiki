@@ -15,6 +15,7 @@ Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Dev
   - [Requirements](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Firmware-Requirements)
   - [Firmware code](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Firmware-Code)
   - [Install for the first time](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Install-the-firmware-code-for-the-first-time)
+  - [Known Bugs]()
 
 <br>
 
