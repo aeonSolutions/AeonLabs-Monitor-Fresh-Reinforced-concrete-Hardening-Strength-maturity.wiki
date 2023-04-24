@@ -92,6 +92,12 @@ For Windows X86/X64 Devices "Cool Term" is a free Serial Terminal software,  rea
                     - $dv token [access password]                     - View Dataverse API TOKEN
                     - $dv set token [access password]                 - Set a new Dataverse API TOKEN
 
+<br>
+
+## Wireless Connectivity
+
+On the first boot, the smart device has configured a default WIFI SSID and password. The credentials are SSID `"SCC WIFI"` and password `"1234567890"`.
+This default wifi network can be deleted with the command `$wifi clear`. This device allows up to 5 WIFI networks connected simultaneously. To add and configure a WIFI network type the command `$wifi ssid` on the Serial Terminal app (BLE/ USB). 
 
 <br>
 <br>
