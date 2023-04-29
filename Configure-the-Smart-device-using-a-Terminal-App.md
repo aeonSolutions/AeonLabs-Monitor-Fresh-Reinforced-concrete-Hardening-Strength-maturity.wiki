@@ -34,6 +34,7 @@ For Windows X86/X64 Devices "Cool Term" is a free Serial Terminal software,  rea
                     - $dt                                - Device Time
                     - $settings reset                    - reset Settings to Default values
                     - $set dn [name]                     - Set device BLE name (max 20 chars)
+                    - $view dn                           - View device BLE name
                     - $set pwd [password]                - Set device access password
                     - $history                           - Measurements History
                     - $wifi status                       - View WIFI status
