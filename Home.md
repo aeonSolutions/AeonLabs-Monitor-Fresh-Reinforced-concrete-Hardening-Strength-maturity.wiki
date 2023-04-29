@@ -36,7 +36,7 @@ Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Dev
 <br>
 
 - Usage on a construction site
-  - [List of GBRL commands]()
+  - [List of GBRL commands](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/GBRL-commands)
   - Ready to install and use free software and Apps
     - [Windows Serial Terminal software](https://freeware.the-meiers.org)
     - [Android BLE Terminal App](https://play.google.com/store/apps/details?id=com.mightyit.gops.bleterminal)
