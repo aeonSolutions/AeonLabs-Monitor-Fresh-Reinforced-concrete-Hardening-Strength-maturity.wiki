@@ -33,20 +33,26 @@ For Windows X86/X64 Devices "Cool Term" is a free Serial Terminal software,  rea
                     - $firmware cfg [on/auto/manual]     - Configure Firmware updates
                     - $dt                                - Device Time
                     - $settings reset                    - reset Settings to Default values
-                    - $set dn [name]                     - Set device BLE name (max 20 chars)
-                    - $view dn                           - View device BLE name
                     - $set pwd [password]                - Set device access password
-                    - $history                           - Measurements History
-                    - $wifi status                       - View WIFI status
-                    - $wifi networks                     - View configured WIFI networks
-                    - $wifi ssid [network name]          - Add WIFI Network
-                    - $wifi clear                        - Clear WIFI credentials
+
+
                     - $dt                                - Device Time
                     - $debug [on/off] [ble/ uart / all]  - Output Debug
                     - $debug status                      - View Debug cfg
                     - debug repository [on/off]          - Save Debug data in the data repository
                     - $debug verbose  [on/off]           - Output all debug messages
                     - $debug errors  [on/off]            - Output only Error messages
+
+<br>
+
+### Device Connectivity Commands
+                    - $wifi status                       - View WIFI status
+                    - $wifi networks                     - View configured WIFI networks
+                    - $wifi ssid [network name]          - Add WIFI Network
+                    - $wifi clear                        - Clear WIFI credentials
+
+                    - $set dn [name]                     - Set device BLE name (max 20 chars)
+                    - $view dn                           - View device BLE name
 
 <br>
 
