@@ -41,6 +41,7 @@
 
 ### Concrete Curing GBRL Commands
                    - $pt                 - View current probe temperature value (°C/°F)
+                   - $probe status       - View Temperature Probe status
                    - $st                 - View current strength value
                    - $ma                 - View current maturity value
                    - $me new             - Initialize a new measurements dataset
