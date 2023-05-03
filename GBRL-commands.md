@@ -84,3 +84,6 @@ This default wifi network can be deleted with the command `$wifi clear`. This de
 ## Factory Reset
 
 Is possible to do a factory reset on the smart device. On the Serial Terminal app (BLE/USB) use the command `$settings reset`. This will restore all factory settings values including the default WIFI Network`"SCC WIFI"`.See Device GBRL commands above for more. 
+
+<br>
+<br>
