@@ -2,6 +2,8 @@
                     - $help $?                           - View available GBRL commands
                     - $ver                               - Device Firmware Version
                     - $uid                               - This Smart Device Unique Serial Number
+                    - $sleep [on/off]                    - Enable/disable device sleep (save battery power)
+
                     - $firmware update                   - Update the Device with a newer Firmware
                     - $firmware cfg [on/auto/manual]     - Configure Firmware updates
                     - $dt                                - Device Time
