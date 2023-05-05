@@ -50,6 +50,7 @@
                    - $probe status       - View Temperature Probe status
                    - $st                 - View current strength value
                    - $ma                 - View current maturity value
+                   - $ufid               - view current data record unique fingerprint ID
                    - $me new             - Initialize a new measurements dataset
                    - $me start           - Start measurements
                    - $me end             - End measurements
