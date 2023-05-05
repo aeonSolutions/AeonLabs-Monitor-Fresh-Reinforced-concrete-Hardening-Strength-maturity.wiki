@@ -19,6 +19,10 @@ Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Dev
 
 <br>
 
+- [Motion Detection Functionalities](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Motion-Detection-Functionalities)
+
+<br>
+
 - Connect a Sensor Probe
   - [How to connect a sensor](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/How-to-connect-a-sensor)
   - [Calibration of temperature sensor DS18B20]()
