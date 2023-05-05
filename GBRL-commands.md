@@ -31,6 +31,8 @@
                     - $set dn [name]                     - Set device BLE name (max 20 chars)
                     - $view dn                           - View device BLE name
 
+                    - $geo info                          - View Geo-location data information (requires a WIFI connection)
+
 <br>
 
 ### Onboard Sensors Commands
