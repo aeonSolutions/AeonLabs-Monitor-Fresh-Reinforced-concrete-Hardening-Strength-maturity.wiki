@@ -117,11 +117,11 @@ one just needs to do the translation on the right side. The text highlighted in 
 
 <br>
 
+**How to manually upload a language pack file**
+
 The final task required is to upload the new, non-existent, language file directly into the corresponding repository. The `base language` file needs to be uploaded to the [translation](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries/tree/main/translation) folder located on the [ESP32 C++ Base Firmware Libraries](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries#readme) repository.  And the other needs to be uploaded to the [translation](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/tree/main/translation) folder of this repository.  
 
 <br>
-
-**How to manually upload a language pack file**
 
 To manually upload the `base language` pack file, open the [translation](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries/tree/main/translation) folder located on the [ESP32 C++ Base Firmware Libraries](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries#readme) repository and select on the top right menu the option "Add a file" >> "Upload files".
 
@@ -134,6 +134,9 @@ To manually upload the second language pack file, open the  [translation](https:
 <p align="center">
   <img src="https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/blob/main/media/github_file_upload.png" height=150>
 </p>
+
+**When all 2 files are uploaded to the respective translation folder of each repository, the language pack you uploaded is immediately available to be installed on the smart device you have, following the procedure described earlier.** 
+
 <br>
 <br>
 
