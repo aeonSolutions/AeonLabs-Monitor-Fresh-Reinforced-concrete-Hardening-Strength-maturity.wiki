@@ -3,7 +3,9 @@ To install another language into the smart device is required first the device t
 
                     - $lang dw [country code]            - Download a language pack to the smart device (requires internet conn.)
 
-make sure the country code is a valid ISO 3166 country code. See a list [here](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes). For example, to install a language pack for Japanese the command to type is `$lang dw jp`. To install a language pack for Swedish type `$lang dw se`. 
+Ensure the country code is a valid [ISO 3166 country code](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes) code. For example, to install a language pack for Japanese the command to type is `$lang dw jp`. To install a language pack for Swedish type `$lang dw se`. 
+
+during installation, the smart device will make a request to GitHub to download 2 files. One is located in the [translation](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries/tree/main/translation) folder located on the [ESP32 C++ Base Firmware Libraries](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries#readme) repository.  And the second is located in the [translation](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/tree/main/translation) folder of this repository. 
 
 **Smart Device Language Selection**
 
