@@ -18,7 +18,8 @@
                     - $debug verbose  [on/off]           - Output all debug messages
                     - $debug errors  [on/off]            - Output only Error messages
 
-                    - $lang set [country code]           - Change the smart device language (requires internet conn.)
+                    - $lang dw [country code]           - Change the smart device language (requires internet conn.)
+                    - $lang set [country code]           - Change the smart device language
 
 <br>
 
