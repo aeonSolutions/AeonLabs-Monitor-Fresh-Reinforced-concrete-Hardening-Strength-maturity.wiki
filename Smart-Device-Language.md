@@ -116,8 +116,18 @@ After manually downloading the 2 language files available and of choice,  one ca
 one just needs to do the translation on the right side. The text highlighted in dark blue.  When all translation is completed. Save the newly translated files with the new country code as a filename plus a `.lang` extension. For example, to save a Japanese language pack the filename must be `jp.lang`. To save as a Swedish language pack the filename must be `se.lang`. 
 
 <br>
+
 The final task required is to upload the new, non-existent, language file directly into the corresponding repository. The `base language` file needs to be uploaded to the [translation](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries/tree/main/translation) folder located on the [ESP32 C++ Base Firmware Libraries](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries#readme) repository.  And the other needs to be uploaded to the [translation](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/tree/main/translation) folder of this repository.  
 
+<br>
+
+**How to manually upload a language pack file**
+
+To manually upload a language pack file, open the translation folder on the respective repository and select on the top right menu the option "upload a file"
+
+<p align="center">
+  <img src="https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries/blob/main/media/github_fileupload.png" height=150>
+</p>
 
 <br>
 <br>
