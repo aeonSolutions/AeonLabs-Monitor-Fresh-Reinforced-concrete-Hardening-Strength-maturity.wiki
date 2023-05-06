@@ -11,13 +11,14 @@
                     - $settings reset                    - reset Settings to Default values
                     - $set pwd [password]                - Set device access password
 
-
                     - $dt                                - Device Time
                     - $debug [on/off] [ble/ uart / all]  - Output Debug
                     - $debug status                      - View Debug cfg
                     - debug repository [on/off]          - Save Debug data in the data repository
                     - $debug verbose  [on/off]           - Output all debug messages
                     - $debug errors  [on/off]            - Output only Error messages
+
+                    - $lang set [country code]           - Change the smart device language (requires internet conn.)
 
 <br>
 
