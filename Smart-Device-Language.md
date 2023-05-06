@@ -35,8 +35,11 @@ After manually downloading the 2 language files available and of choice,  one ca
 
 `{`
 	`"mat_sensor_init": "maturity sensor init on IO",`
+
 	`"num_temp_probes": "The number of Temperature probes is",`
+
 	`"parasite_power": "Parasite power is",`
+
 	`"unable_find_probe": "Unable to find address temperature probe address. Is it connected",`
 	`"probe_addr": "Probe Address",`
 	`"probe_resolution": "Probe Resolution",`
