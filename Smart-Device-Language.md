@@ -123,12 +123,17 @@ The final task required is to upload the new, non-existent, language file direct
 
 **How to manually upload a language pack file**
 
-To manually upload a language pack file, open the translation folder on the respective repository and select on the top right menu the option "upload a file"
+To manually upload the `base language` pack file, open the [translation](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries/tree/main/translation) folder located on the [ESP32 C++ Base Firmware Libraries](https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries#readme) repository and select on the top right menu the option "Add a file" >> "Upload files".
 
 <p align="center">
   <img src="https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries/blob/main/media/github_fileupload.png" height=150>
 </p>
 
+To manually upload the second language pack file, open the  [translation](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/tree/main/translation) folder of this repository and select on the top right menu the option "Add a file" >> "Upload files".
+
+<p align="center">
+  <img src="https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries/blob/main/media/github_fileupload.png" height=150>
+</p>
 <br>
 <br>
 
