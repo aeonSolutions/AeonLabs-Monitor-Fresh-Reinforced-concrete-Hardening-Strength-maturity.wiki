@@ -20,7 +20,7 @@ Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Dev
 <br>
 
 - Smart Device Language 
-  - [Language Selection]()
+  - [Language Selection](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Smart-Device-Language)
 
 <br>
 
