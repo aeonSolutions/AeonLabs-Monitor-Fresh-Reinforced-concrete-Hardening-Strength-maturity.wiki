@@ -22,6 +22,8 @@ During installation, the smart device will make a request to GitHub to download 
 
 **Smart Device Language Pack Selection**
 
+After the installation of a language pack, the language will be available to select and use. To change the smart device's language type the following $GBRL command on an Serial Terminal app. Again, make sure the country code is a valid [ISO 3166 country code](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes) code. For example, to select the Japanese language pack the command to type is `$lang set jp`. To select the Swedish language pack type `$lang set se`. 
+
                     - $lang set [country code]           - Change the smart device language
 
 
