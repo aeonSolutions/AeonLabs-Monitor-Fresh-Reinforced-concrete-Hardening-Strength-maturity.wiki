@@ -26,6 +26,7 @@ After the installation of a language pack, the language will be available to sel
 
                     - $lang set [country code]           - Change the smart device language
 
+<br>
 
 **Language Packs availability**
 
@@ -109,6 +110,8 @@ After manually downloading the 2 language files available and of choice,  one ca
 }
 
 ```
+
+one just needs to do the translation on the right side. The text highlighted in dark blue.  When all translation is completed. Save the newly translated files with the new country code as a filename plus a `.lang` extension. For example, to save a Japanese language pack the filename must be `jp.lang`. To save as a Swedish language pack the filename must be `se.lang`. 
 
 <br>
 <br>
