@@ -132,7 +132,7 @@ To manually upload the `base language` pack file, open the [translation](https:/
 To manually upload the second language pack file, open the  [translation](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/tree/main/translation) folder of this repository and select on the top right menu the option "Add a file" >> "Upload files".
 
 <p align="center">
-  <img src="https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries/blob/main/media/github_fileupload.png" height=150>
+  <img src="https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/blob/main/media/github_file_upload.png" height=150>
 </p>
 <br>
 <br>
