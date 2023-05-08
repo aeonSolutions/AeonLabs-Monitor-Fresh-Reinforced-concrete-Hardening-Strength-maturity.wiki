@@ -1,7 +1,7 @@
 ### Device GBRL Commands
                     - $help $?                           - View available GBRL commands
                     - $ver                               - Device Firmware Version
-                    - $uid                               - This Smart Device Unique Serial Number
+                    - $did                               - This Smart Device Unique Serial Number
                     - $sleep [on/off]                    - Enable/disable device sleep (save battery power)
                     - $sleep status                      - View current device sleep status 
 
@@ -25,6 +25,7 @@
 
 ### Device Connectivity Commands
                     - $wifi status                       - View WIFI status
+                    - $wifi nearby                       - View WIFI networks nearby
                     - $wifi networks                     - View configured WIFI networks
                     - $wifi ssid [network name]          - Add WIFI Network
                     - $wifi clear                        - Clear WIFI credentials
