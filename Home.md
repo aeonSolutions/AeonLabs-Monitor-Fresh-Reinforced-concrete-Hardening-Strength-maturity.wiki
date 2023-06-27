@@ -4,18 +4,41 @@ This smart device was designed from the start with mind usage at any constructio
 
 <br>
 
+## Advantages to contractors
+ - [How can contractors in construction benefit by monitoring temperature differentials in mass concrete](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/How-can-contractors-in-construction-benefit-by-monitoring-temperature-differentials-in-mass-concrete)
+
+<br>
+
+## How Maturity and Concrete Strength are determined
+  - [Customizable Modeling for Calculation of Maturity and Strength Estimation](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Customizable-Modelling-for-Maturity-and-strength-Estimation)
+  - [Available literature](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/tree/main/literature)
+
+<br>
+
+## Usage on a construction site
+  - [List of GBRL commands](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/GBRL-commands)
+  - Ready to install and use free software and Apps
+    - [Windows Serial Terminal software](https://freeware.the-meiers.org)
+    - [Android BLE Terminal App](https://play.google.com/store/apps/details?id=com.mightyit.gops.bleterminal)
+    - [Apple iPhone BLE Terminal App](https://apps.apple.com/us/app/bluetooth-terminal/id1058693037)
+    - [Apple iPad BLE Terminal App](https://apps.apple.com/us/app/ble-terminal-bluetooth-tools/id1511543453)
+  - [Configure the Smart device using a Terminal App](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Configure-the-Smart-device-using-a-Terminal-App)
+
+<br>
+
+## Where to Buy one
 - Buy one ready to deploy at a construction site
   - [Buy one on Tindie](https://www.tindie.com/products/aeonlabs/smart-concrete-strength-monitor/)
 
 <br>
 
-- Assemble one by yourself
+## Assemble one by yourself
   - [Parts needed](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Parts-needed)
   - [PCB components](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/PCB-components)
 
 <br>
 
-- Firmware code 
+## Firmware code 
   - [Requirements](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Firmware-Requirements)
   - [Firmware code](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Firmware-Code)
   - [Install for the first time](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Install-the-firmware-code-for-the-first-time)
@@ -40,23 +63,6 @@ This smart device was designed from the start with mind usage at any constructio
 
 - Power Management
   - [Estimate battery life](https://climbers.net/sbc/iot-battery-runtime-calculator/?cell=lipo&cellmah=2000&reg=custom&regvmin=3.3&m1=140&m1unit=0&m1sec=300&m2=0.03&m2unit=0)
-
-<br>
-
-- How Maturity and Concrete Strength are determined
-  - [Customizable Modeling for Calculation of Maturity and Strength Estimation](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Customizable-Modelling-for-Maturity-and-strength-Estimation)
-  - [Available literature](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/tree/main/literature)
-
-<br>
-
-- Usage on a construction site
-  - [List of GBRL commands](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/GBRL-commands)
-  - Ready to install and use free software and Apps
-    - [Windows Serial Terminal software](https://freeware.the-meiers.org)
-    - [Android BLE Terminal App](https://play.google.com/store/apps/details?id=com.mightyit.gops.bleterminal)
-    - [Apple iPhone BLE Terminal App](https://apps.apple.com/us/app/bluetooth-terminal/id1058693037)
-    - [Apple iPad BLE Terminal App](https://apps.apple.com/us/app/ble-terminal-bluetooth-tools/id1511543453)
-  - [Configure the Smart device using a Terminal App](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Configure-the-Smart-device-using-a-Terminal-App)
 
 <br>
 <br>
