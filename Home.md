@@ -12,6 +12,7 @@ This smart device was designed from the start with mind usage at any constructio
 ## How Maturity and Concrete Strength are determined
   - [Customizable Modeling for Calculation of Maturity and Strength Estimation](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki/Customizable-Modelling-for-Maturity-and-strength-Estimation)
   - [Available literature](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/tree/main/literature)
+  - [Standard Practice for Estimating Concrete Strength by the Maturity Method](https://www.astm.org/c1074-19e01.html)
 
 <br>
 
