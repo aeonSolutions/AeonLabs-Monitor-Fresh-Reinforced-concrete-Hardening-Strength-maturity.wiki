@@ -1,3 +1,13 @@
+ [Index](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki) >> Parts needed
+
+
+<div align="right">
+ <a href="https://translate.google.com/translate?sl=en&tl=pt&hl=en&u=https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki&client=webapp">Change language</a> <br>
+Last update 22-11-2023
+</div>
+
+<br>
+
 ## Parts needed to assemble one ready to deploy at any construction site
 
 -  [Electronic Case Enclosure Waterproof Junction Box](https://s.click.aliexpress.com/e/_DCuKwB1)
