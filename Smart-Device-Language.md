@@ -1,3 +1,13 @@
+ [Index](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki) >> Smart Device Language
+
+
+<div align="right">
+ <a href="https://translate.google.com/translate?sl=en&tl=pt&hl=en&u=https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki&client=webapp">Change language</a> <br>
+Last update 22-11-2023
+</div>
+
+<br>
+
 The Smart Concrete Curing Monitor device has the ability to download and install other languages other than the default English language that is installed. 
 
 <br>
