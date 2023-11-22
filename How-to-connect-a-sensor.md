@@ -1,3 +1,13 @@
+ [Index](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki) >> How to connect a sensor
+
+
+<div align="right">
+ <a href="https://translate.google.com/translate?sl=en&tl=pt&hl=en&u=https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki&client=webapp">Change language</a> <br>
+Last update 22-11-2023
+</div>
+
+<br>
+
 ## Pinout 
 To connect a sensor to the smart DAQ follow the convention wire colours:
 - Red for power (max 5.0V DC)  (PWR pin)
