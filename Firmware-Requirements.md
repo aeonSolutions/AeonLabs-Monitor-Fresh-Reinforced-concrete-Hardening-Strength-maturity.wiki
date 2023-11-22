@@ -7,7 +7,7 @@ Anyone can use the PCB available on this repository [AeonLabs-MCU-Burner-USB-to-
 Those who prefer buying already assembled, ready-to-deploy, and do live monitoring at a construction site can buy at my [Tindie store](https://www.tindie.com/stores/aeonlabs/).  
 
 <p align="center">
-   <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/progIDE.png" width=400>
+   <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/progIDE.png" width=400>
 </p>
 
 <br />
