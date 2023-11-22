@@ -1,3 +1,13 @@
+ [Index](https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki) >> Configure the Smart device using a Terminal App
+
+
+<div align="right">
+ <a href="https://translate.google.com/translate?sl=en&tl=pt&hl=en&u=https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki&client=webapp">Change language</a> <br>
+Last update 22-11-2023
+</div>
+
+<br>
+
 The following $GBRL style commands are available to set up, configure and view sensor data using any BLE terminal App on Google Play or the Apple Store.
 Or Any Terminal software for Windows, Linux, or MacOS.
 
