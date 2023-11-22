@@ -1,3 +1,13 @@
+ [Open Science Research Projects](https://github.com/aeonSolutions/Open-Scientific-Research) >> How can contractors in construction benefit by monitoring temperature differentials in mass concrete 
+
+
+<div align="right">
+ <a href="https://translate.google.com/translate?sl=en&tl=pt&hl=en&u=https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki&client=webapp">Change language</a> <br>
+Last update 22-11-2023
+</div>
+
+<br>
+
 Monitoring temperature differentials in mass concrete can provide several benefits to contractors in construction. Here are some ways contractors can benefit from monitoring temperature differentials in mass concrete:
 
 Early detection of issues: Temperature differentials can lead to various problems in mass concrete, such as cracking, curling, and differential settlement. By monitoring temperature differentials, contractors can detect these issues at an early stage, allowing them to take proactive measures to prevent or mitigate them. This can save significant costs and time associated with repairing or resolving problems after the concrete has set.
