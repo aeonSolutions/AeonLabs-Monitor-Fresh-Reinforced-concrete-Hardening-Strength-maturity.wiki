@@ -1,3 +1,10 @@
+<div align="right">
+ <a href="https://translate.google.com/translate?sl=en&tl=pt&hl=en&u=https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/wiki&client=webapp">Change language</a> <br>
+Last update 22-11-2023
+</div>
+
+<br>
+
 Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Device Wiki!
 
 This smart device was designed from the start with mind usage at any construction site, even in remote areas, by engineers and construction workers qualified to handle it during the construction of any concrete element. However, is not limited to measurements only on concrete construction materials. Its mathematical formula algorithm allows the definition of any curing model for any construction material other than concrete, making it suitable for evaluation of more traditional construction works such as "rammed earth". Below is a list of useful topics important to understand before usage. If you find any particular topic missing send Miguel Tomas a message to mtpsilva@gmail.com or open an issue here on GitHub.
