@@ -7,7 +7,14 @@ Last update 22-11-2023
 
 Welcome to the Smart Fresh Reinforced Concrete Hardening/Strength & Maturity Device Wiki!
 
-This smart device was designed from the start with mind usage at any construction site, even in remote areas, by engineers and construction workers qualified to handle it during the construction of any concrete element. However, is not limited to measurements only on concrete construction materials. Its mathematical formula algorithm allows the definition of any curing model for any construction material other than concrete, making it suitable for evaluation of more traditional construction works such as "rammed earth". Below is a list of useful topics important to understand before usage. If you find any particular topic missing send Miguel Tomas a message to mtpsilva@gmail.com or open an issue here on GitHub.
+This smart device was designed from the start with mind usage at any construction site, even in remote areas, by engineers and construction workers qualified to handle it during the construction of any concrete element. However, is not limited to measurements only on concrete construction materials. Its mathematical formula algorithm allows the definition of any curing model for any construction material other than concrete, making it suitable for the evaluation of more traditional construction works such as "rammed earth". Below is a list of useful topics important to understand before usage. If you find any particular topic missing send Miguel Tomas a message to mtpsilva@gmail.com or open an issue here on GitHub.
+
+<p align="center">
+   <img height="100px" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/CE_READY.png">
+<br>
+<sup> <strong>This hardware electronics is "CE Ready" meaning it is ready to get a CE marking</stromg> </sup>
+
+</p>
 
 <br>
 
