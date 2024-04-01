@@ -12,7 +12,7 @@ This smart device was designed from the start with mind usage at any constructio
 <p align="center">
    <img height="100px" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/CE_READY.png">
 <br>
-<sup> <strong>This hardware electronics is "CE Ready" meaning it is ready to get a CE marking</stromg> </sup>
+<sup> <strong>This hardware electronics is "CE Ready" meaning it is ready to get a CE marking. To learn more about this marking go to <a href="https://en.wikipedia.org/wiki/CE_marking">Wikipedia here</a>.  </stromg> </sup>
 
 </p>
 
